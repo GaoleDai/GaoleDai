@@ -5,25 +5,21 @@
 
 ## Featured Projects · 代表项目
 
-### [<img src="./assets/smartcs.svg" width="24" height="24" align="absmiddle" alt=""> SmartCS](https://github.com/GaoleDai/agent-service-workbench) · 电商售后智能客服
+### [![SmartCS · 电商售后智能客服](./assets/smartcs-cover.svg)](https://github.com/GaoleDai/agent-service-workbench)
 
-[![SmartCS 客服工作台，左侧是会话，中央显示带原文引用的售后答复，右侧展示 Agent 分派和合规审查](./assets/smartcs-workbench.png)](./assets/smartcs-workbench.png)
-
-SmartCS 把政策咨询、订单查询和退款申请放在同一段对话里。LangGraph 调度四个 Agent，政策答复附原文出处。涉及工单写入时，模型只提交方案，**服务端校验权限、按需送审并保存执行回执**。
+SmartCS 通过 LangGraph 调度四个 Agent，处理政策咨询、订单查询和退款申请。政策答复附原文出处，工单由**服务端核验权限、按需送审并保存回执**。
 
 [![Live Demo](./assets/demo.svg)](http://101.132.94.33:18000/) [![Architecture](./assets/architecture.svg)](https://github.com/GaoleDai/agent-service-workbench#核心设计) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/agent-service-workbench#评测结果)
 
-### [<img src="./assets/metriclens.svg" width="24" height="24" align="absmiddle" alt=""> MetricLens](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics) · 多智能体数据分析工作台
+### [![MetricLens · 多智能体数据分析工作台](./assets/metriclens-cover.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics)
 
-[![MetricLens 网页工作台，界面保留 DS Studio 名称。对话中可预览、下载和修订报告，右侧展示任务状态与数据来源](./assets/metriclens-workbench.png)](./assets/metriclens-workbench.png)
-
-用户通过网页、飞书或 MCP 提问，系统从授权文件和 PostgreSQL 表中选择数据源。Deep Agents 协调分析与报告生成，**报告指标可追溯到源文件或 SQL 快照**。用户可以接着修改 HTML 或 Excel 报告，逐版对照结果。
+MetricLens 支持从网页、飞书或 MCP 发起分析。Deep Agents 协调文件分析与只读 SQL 查询，生成可逐版修订的 HTML 或 Excel 报告。**指标可追溯到源文件或查询快照**。
 
 [![Source Code](./assets/source.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/tree/main/src) [![Workflow](./assets/workflow.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#不配置密钥先验证两种工作流)
 
-### [<img src="./assets/memory.svg" width="24" height="24" align="absmiddle" alt=""> Agent Memory Lab](https://github.com/GaoleDai/four-layer-agent-memory-lab) · 跨会话记忆实验台
+### [![Agent Memory Lab · 跨会话记忆实验台](./assets/memory-cover.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab)
 
-在同一个选餐任务中，对比四层记忆与 Deep Agents 文件记忆，另设关闭长期记忆的对照组。实验台并排展示召回的偏好、SQL 筛选条件、耗时和 Token 用量，方便核查**哪些偏好真正影响了推荐**。
+Agent Memory Lab 用同一个选餐任务对比四层记忆、Deep Agents 文件记忆和无记忆基线。并排查看召回的偏好与 SQL 条件，核查**哪些偏好真正影响了推荐**，同时比较耗时和 Token 用量。
 
 [![Architecture](./assets/memory-architecture.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab#四层记忆与跨会话编排) [![Experiment](./assets/experiment.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/MEAL_LAB.md)
 

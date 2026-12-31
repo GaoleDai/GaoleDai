@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" role="img" aria-labelledby="cover1-title"><title id="cover1-title">MetricLens · 多源数据分析与报告</title>
+<defs><linearGradient id="cover1-bg" x1="0" x2="1" y1=".3" y2=".12"><stop stop-color="#043938"/><stop offset=".63" stop-color="#005e60"/><stop offset="1" stop-color="#078688"/></linearGradient>
+<linearGradient id="cover1-glass" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#cefff0" stop-opacity=".33"/><stop offset="1" stop-color="#8bf7df" stop-opacity=".09"/></linearGradient>
+<pattern id="cover1-dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="white" opacity=".16"/></pattern><clipPath id="cover1-bounds"><rect width="960" height="164" rx="15"/></clipPath></defs>
+<g clip-path="url(#cover1-bounds)"><rect width="960" height="164" fill="url(#cover1-bg)"/><rect x="500" width="460" height="164" fill="url(#cover1-dot)"/>
+<path d="M396 176 C521 117 452 34 615 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.048" />
+<path d="M408 176 C533 117 464 34 627 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.057" />
+<path d="M420 176 C545 117 476 34 639 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.066" />
+<path d="M432 176 C557 117 488 34 651 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.075" />
+<path d="M444 176 C569 117 500 34 663 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.08399999999999999" />
+<path d="M456 176 C581 117 512 34 675 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.093" />
+<path d="M468 176 C593 117 524 34 687 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.102" />
+<path d="M480 176 C605 117 536 34 699 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.111" />
+<path d="M492 176 C617 117 548 34 711 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.12" />
+<path d="M504 176 C629 117 560 34 723 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.129" />
+<path d="M516 176 C641 117 572 34 735 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.138" />
+<path d="M528 176 C653 117 584 34 747 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.147" />
+<path d="M540 176 C665 117 596 34 759 -17" fill="none" stroke="#8bf7df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.15599999999999997" />
+<text x="36" y="82" font-weight="700" font-size="52" letter-spacing="-1.45" fill="white" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">MetricLens</text>
+<text x="39" y="128" font-weight="500" font-size="29" letter-spacing="0.6" fill="#cefff0" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">多源数据分析与报告</text>
+<path d="M473 82H548 M617 82H713M882 82H970" fill="none" stroke="#8bf7df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+<circle cx="503" cy="82" r="4" fill="#8bf7df" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="923" cy="82" r="4" fill="#8bf7df" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M546 51V111C546 127 616 127 616 111V51" fill="url(#cover1-glass)" stroke="#cefff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<ellipse cx="581" cy="51" rx="35" ry="12" fill="url(#cover1-glass)" stroke="#cefff0" stroke-width="2"/>
+<path d="M546 71c0 16 70 16 70 0" fill="none" stroke="#cefff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M546 91c0 16 70 16 70 0" fill="none" stroke="#cefff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<circle cx="655" cy="82" r="5" fill="#8bf7df" stroke="#005e60" stroke-width="2" opacity="1"/>
+<path d="M668 76L674 82L668 88" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<rect x="701" y="25" width="181" height="114" rx="13" fill="#005e60" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="701" y="25" width="181" height="114" rx="13" fill="url(#cover1-glass)" stroke="#cefff0" stroke-width="1.8" opacity="1"/>
+<path d="M718 119H865" fill="none" stroke="#8bf7df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<rect x="725" y="93" width="14" height="24" rx="3" fill="#cefff0" stroke="none" stroke-width="0" opacity="0.35"/>
+<rect x="754" y="76" width="14" height="41" rx="3" fill="#cefff0" stroke="none" stroke-width="0" opacity="0.485"/>
+<rect x="783" y="84" width="14" height="33" rx="3" fill="#cefff0" stroke="none" stroke-width="0" opacity="0.62"/>
+<rect x="812" y="63" width="14" height="54" rx="3" fill="#cefff0" stroke="none" stroke-width="0" opacity="0.755"/>
+<rect x="841" y="45" width="14" height="72" rx="3" fill="#8bf7df" stroke="none" stroke-width="0" opacity="0.89"/>
+<path d="M730 78L760 59L790 67L819 45L848 37" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<circle cx="730" cy="78" r="3.3" fill="#005e60" stroke="#fff" stroke-width="2" opacity="1"/>
+<circle cx="760" cy="59" r="3.3" fill="#005e60" stroke="#fff" stroke-width="2" opacity="1"/>
+<circle cx="790" cy="67" r="3.3" fill="#005e60" stroke="#fff" stroke-width="2" opacity="1"/>
+<circle cx="819" cy="45" r="3.3" fill="#005e60" stroke="#fff" stroke-width="2" opacity="1"/>
+<circle cx="848" cy="37" r="3.3" fill="#005e60" stroke="#fff" stroke-width="2" opacity="1"/>
+</g></svg>

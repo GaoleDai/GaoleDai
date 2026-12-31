@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" role="img" aria-labelledby="cover2-title"><title id="cover2-title">Agent Memory Lab · 跨会话记忆对照实验</title>
+<defs><linearGradient id="cover2-bg" x1="0" x2="1" y1=".3" y2=".12"><stop stop-color="#301762"/><stop offset=".63" stop-color="#4b2a94"/><stop offset="1" stop-color="#8059d9"/></linearGradient>
+<linearGradient id="cover2-glass" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f1dfff" stop-opacity=".33"/><stop offset="1" stop-color="#e3b5ff" stop-opacity=".09"/></linearGradient>
+<pattern id="cover2-dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="white" opacity=".16"/></pattern><clipPath id="cover2-bounds"><rect width="960" height="164" rx="15"/></clipPath></defs>
+<g clip-path="url(#cover2-bounds)"><rect width="960" height="164" fill="url(#cover2-bg)"/><rect x="500" width="460" height="164" fill="url(#cover2-dot)"/>
+<path d="M396 176 C521 117 452 34 615 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.048" />
+<path d="M408 176 C533 117 464 34 627 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.057" />
+<path d="M420 176 C545 117 476 34 639 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.066" />
+<path d="M432 176 C557 117 488 34 651 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.075" />
+<path d="M444 176 C569 117 500 34 663 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.08399999999999999" />
+<path d="M456 176 C581 117 512 34 675 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.093" />
+<path d="M468 176 C593 117 524 34 687 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.102" />
+<path d="M480 176 C605 117 536 34 699 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.111" />
+<path d="M492 176 C617 117 548 34 711 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.12" />
+<path d="M504 176 C629 117 560 34 723 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.129" />
+<path d="M516 176 C641 117 572 34 735 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.138" />
+<path d="M528 176 C653 117 584 34 747 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.147" />
+<path d="M540 176 C665 117 596 34 759 -17" fill="none" stroke="#e3b5ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.15599999999999997" />
+<text x="36" y="82" font-weight="700" font-size="47" letter-spacing="-1.45" fill="white" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">Agent Memory Lab</text>
+<text x="39" y="128" font-weight="500" font-size="29" letter-spacing="0.6" fill="#f1dfff" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">跨会话记忆对照实验</text>
+<path d="M482 82H590Q605 82 613 69L624 54Q630 44 641 44H729 M579 82Q605 82 613 96L624 111Q630 120 641 120H729 M782 82H970" fill="none" stroke="#e3b5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+<circle cx="525" cy="82" r="4" fill="#e3b5ff" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="932" cy="82" r="4" fill="#e3b5ff" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="541" y="61" width="43" height="42" rx="11" fill="#4b2a94" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="541" y="61" width="43" height="42" rx="11" fill="url(#cover2-glass)" stroke="#f1dfff" stroke-width="1.7" opacity="1"/>
+<path d="M552 76H572M552 83H572M552 90H565" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M652 116L738 86Q744 84 750 86L836 116Q842 118 836 120L750 150Q744 152 738 150L652 120Q646 118 652 116Z" fill="#4b2a94" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M652 116L738 86Q744 84 750 86L836 116Q842 118 836 120L750 150Q744 152 738 150L652 120Q646 118 652 116Z" fill="url(#cover2-glass)" stroke="#e3b5ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.6699999999999999" />
+<circle cx="681" cy="123" r="2.4" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M652 92L738 62Q744 60 750 62L836 92Q842 94 836 96L750 126Q744 128 738 126L652 96Q646 94 652 92Z" fill="#4b2a94" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M652 92L738 62Q744 60 750 62L836 92Q842 94 836 96L750 126Q744 128 738 126L652 96Q646 94 652 92Z" fill="url(#cover2-glass)" stroke="#e3b5ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.78" />
+<circle cx="681" cy="99" r="2.4" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M652 68L738 38Q744 36 750 38L836 68Q842 70 836 72L750 102Q744 104 738 102L652 72Q646 70 652 68Z" fill="#4b2a94" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M652 68L738 38Q744 36 750 38L836 68Q842 70 836 72L750 102Q744 104 738 102L652 72Q646 70 652 68Z" fill="url(#cover2-glass)" stroke="#e3b5ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.89" />
+<circle cx="681" cy="75" r="2.4" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M652 44L738 14Q744 12 750 14L836 44Q842 46 836 48L750 78Q744 80 738 78L652 48Q646 46 652 44Z" fill="#8059d9" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<path d="M652 44L738 14Q744 12 750 14L836 44Q842 46 836 48L750 78Q744 80 738 78L652 48Q646 46 652 44Z" fill="url(#cover2-glass)" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<circle cx="681" cy="51" r="2.4" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M710 46L744 34L778 46L744 58Z M744 34V58M710 46H778" fill="none" stroke="#f1dfff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+<circle cx="710" cy="46" r="3.6" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="744" cy="34" r="3.6" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="778" cy="46" r="3.6" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="744" cy="58" r="3.6" fill="#fff" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="884" cy="82" r="23" fill="#4b2a94" stroke="none" stroke-width="2" opacity="1"/>
+<circle cx="884" cy="82" r="23" fill="url(#cover2-glass)" stroke="#e3b5ff" stroke-width="2" opacity="1"/>
+<path d="M875 84a10 10 0 1 0 3-9l-4 4m0-7v7h7M884 77v6l5 3" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+</g></svg>
