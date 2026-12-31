@@ -3,6 +3,8 @@
   <img src="./assets/banner-light.svg" alt="Gaole Dai · AI Agent Engineer" width="100%">
 </picture>
 
+[公开交流 · GitHub Issues](https://github.com/GaoleDai/GaoleDai/issues/new) · [在线体验 SmartCS](http://101.132.94.33:18000/)
+
 ## Featured Projects · 代表项目
 
 ### [![SmartCS · 电商售后智能客服](./assets/smartcs-cover.svg)](https://github.com/GaoleDai/agent-service-workbench)
