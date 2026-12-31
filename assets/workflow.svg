@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="34" viewBox="0 0 94 34" role="img" aria-label="Workflow">
+  <rect x=".5" y=".5" width="93" height="33" rx="7" fill="#f1f5fa" stroke="#c4d1df"/>
+  <path d="M2 2h5v5H2zM13 13h5v5h-5zM4.5 7v4q0 4.5 4.5 4.5h4M12 4.5h5m-2.5-2.5L17 4.5 14.5 7" fill="none" stroke="#293f59" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(10 9) scale(.8)"/>
+  <text x="57.5" y="21.7" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#293f59">Workflow</text>
+</svg>

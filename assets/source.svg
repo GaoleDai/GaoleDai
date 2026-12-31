@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="34" viewBox="0 0 116 34" role="img" aria-label="Source Code">
+  <rect x=".5" y=".5" width="115" height="33" rx="7" fill="#006e65" stroke="#006e65"/>
+  <path d="M6 5l-5 5 5 5M14 5l5 5-5 5M12 2 8 18" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(10 9) scale(.8)"/>
+  <text x="68.5" y="21.7" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#fff">Source Code</text>
+</svg>

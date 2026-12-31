@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="34" viewBox="0 0 108 34" role="img" aria-label="Experiment">
+  <rect x=".5" y=".5" width="107" height="33" rx="7" fill="#f1f5fa" stroke="#c4d1df"/>
+  <path d="M7 2h6M8 2v6l-5 8q-1 2 1 2h12q2 0 1-2l-5-8V2M6 12h8" fill="none" stroke="#293f59" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(10 9) scale(.8)"/>
+  <text x="64.5" y="21.7" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" fill="#293f59">Experiment</text>
+</svg>
