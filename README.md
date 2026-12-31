@@ -7,30 +7,30 @@
 
 ### [![SmartCS · 电商售后智能客服](./assets/smartcs-cover.svg)](https://github.com/GaoleDai/agent-service-workbench)
 
-SmartCS 通过 LangGraph 调度四个 Agent，处理政策咨询、订单查询和退款申请。政策答复附原文出处，工单由**服务端核验权限、按需送审并保存回执**。
+顾客可以在同一段对话里查询退货政策、核对订单并申请退款。LangGraph 协调四个 Agent，政策答复附上原文出处。**退款工单由服务端核验并按需送审**，网络中断后重试也能取回原回执。
 
 [![Live Demo](./assets/demo.svg)](http://101.132.94.33:18000/) [![Architecture](./assets/architecture.svg)](https://github.com/GaoleDai/agent-service-workbench#核心设计) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/agent-service-workbench#评测结果)
 
 ### [![MetricLens · 多智能体数据分析工作台](./assets/metriclens-cover.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics)
 
-MetricLens 支持从网页、飞书或 MCP 发起分析。Deep Agents 协调文件分析与只读 SQL 查询，生成可逐版修订的 HTML 或 Excel 报告。**指标可追溯到源文件或查询快照**。
+在网页、飞书或 MCP 客户端提问，Deep Agents 从授权文件或 PostgreSQL 查询数据，生成可修订的 HTML 或 Excel 报告。同一订单有多件商品和多笔付款时，系统按各自的统计口径汇总，**避免重复计数，并保留查询快照供复核**。
 
 [![Source Code](./assets/source.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/tree/main/src) [![Workflow](./assets/workflow.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#不配置密钥先验证两种工作流)
 
 ### [![Agent Memory Lab · 跨会话记忆实验台](./assets/memory-cover.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab)
 
-Agent Memory Lab 用同一个选餐任务对比四层记忆、Deep Agents 文件记忆和无记忆基线。并排查看召回的偏好与 SQL 条件，核查**哪些偏好真正影响了推荐**，同时比较耗时和 Token 用量。
+**助手记住了预算，选餐时也遵守了吗？** 实验台用同一组问题对比四层记忆、Deep Agents 文件记忆和关闭长期记忆的结果。在新会话里，可以逐项核对召回的偏好、实际执行的 SQL 条件、耗时和 Token 用量。
 
 [![Architecture](./assets/memory-architecture.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab#四层记忆与跨会话编排) [![Experiment](./assets/experiment.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/MEAL_LAB.md)
 
 ## Engineering & Benchmarks · 工程实践
 
-| 验证方向 | 实验设计与结果 |
-| :--- | :--- |
-| [RAG 检索](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/rag-chunking-evaluation.md) | 合并同一条款的相邻段落后，重排前五条结果能找齐证据的题数从 **12/16 增至 16/16**。换用第二轮新题后，从 **11/12 增至 12/12**。 |
-| [Agent 决策](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/portfolio/agent-benchmark.md) | 48 道任务，每种配置重复 3 轮。使用同一规划提示词，跳过服务端校验时平均决策成功率为 **74.31%**，启用校验后为 **92.36%**。 |
-| [跨会话记忆](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/VALIDATION.md) | 在不携带上轮聊天记录的新会话中，两种记忆引擎都把预算、口味和热量限制带入了查询。关闭长期记忆后，两组均使用默认条件。 |
-| [并发与恢复](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/implementation-history/17-transactional-execution.md) | 在退款工单演练中，**24 次并发重试**均复用原回执，没有重复建单。若进程在数据库提交后、检查点保存前退出，恢复时先查原回执。 |
+| 验证方向 | 对照方法 | 结果 |
+| :--- | :--- | :--- |
+| [RAG 检索](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/rag-chunking-evaluation.md) | 合并同条款相邻段落，检查重排前 5 条能否找齐证据 | 首轮 **12/16 → 16/16**，新题 **11/12 → 12/12** |
+| [Agent 决策](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/portfolio/agent-benchmark.md) | 固定规划提示词，对比启用服务端校验前后，48 题各跑 3 轮 | 平均决策成功率 **74.31% → 92.36%** |
+| [跨会话记忆](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/VALIDATION.md) | 清空对话上下文，对比开启和关闭长期记忆时的 SQL | 两种引擎都沿用了预算、口味和热量限制，关闭后均使用默认值 |
+| [并发与恢复](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/implementation-history/17-transactional-execution.md) | 对同一笔已提交的退款工单发起 24 次并发重试 | **24 次均返回原回执**，未重复建单 |
 
 <details>
 <summary>查看检索成本、评测范围与故障恢复条件</summary>
@@ -41,6 +41,6 @@ Agent Memory Lab 用同一个选餐任务对比四层记忆、Deep Agents 文件
 
 **记忆对照**　实验分别保存两组记忆，再用相同问题检查实际查询条件。单次耗时与 Token 用量会受模型调用过程影响，不据此给两种方案排名。
 
-**故障恢复**　MetricLens 的[同机双 Worker 演练](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/blob/main/docs/多Worker租约_实现与故障验收.md)使用 PostgreSQL 租约和共享存储。任务接管后，旧进程的迟到写入会被拒绝。跨物理机部署尚未验证。
+**故障恢复**　SmartCS 在数据库提交后、检查点保存前中断时，恢复流程会先查询原回执。MetricLens 的[同机双 Worker 演练](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/blob/main/docs/多Worker租约_实现与故障验收.md)使用 PostgreSQL 租约和共享存储。任务接管后，旧进程的迟到写入会被拒绝。跨物理机部署尚未验证。
 
 </details>
