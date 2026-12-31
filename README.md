@@ -17,7 +17,7 @@
 
 在网页、飞书或 MCP 客户端提问，Deep Agents 从授权文件或 PostgreSQL 查询数据，生成可修订的 HTML 或 Excel 报告。同一订单有多件商品和多笔付款时，系统按各自的统计口径汇总，**避免重复计数，并保留查询快照供复核**。
 
-[![Source Code](./assets/source.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/tree/main/src) [![Workflow](./assets/workflow.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#不配置密钥先验证两种工作流)
+[![离线演示 · 用合成数据修订报告](./assets/report-demo.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/blob/main/docs/screenshots/report-revision.gif) [![Workflow](./assets/workflow.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作) [![Evaluation](./assets/evaluation.svg)](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#不配置密钥先验证两种工作流)
 
 ### [![Agent Memory Lab · 跨会话记忆实验台](./assets/memory-cover.svg)](https://github.com/GaoleDai/four-layer-agent-memory-lab)
 
