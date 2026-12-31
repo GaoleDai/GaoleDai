@@ -3,8 +3,6 @@
   <img src="./assets/banner-light.svg" alt="Gaole Dai · AI Agent Engineering" width="100%">
 </picture>
 
-我用 Python 开发智能客服和数据分析应用。这里也记录了我对检索质量和跨会话记忆的实验。
-
 ## 代表项目
 
 ### [<img src="./assets/smartcs.svg" width="24" height="24" align="absmiddle" alt=""> SmartCS](https://github.com/GaoleDai/agent-service-workbench) · 电商售后多智能体客服系统
