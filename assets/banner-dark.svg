@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 246" width="1100" height="246" role="img" aria-labelledby="name"><title id="name">Gaole Dai · AI Agent Engineering</title>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9acaff" opacity=".19"/></pattern><linearGradient id="flow"><stop stop-color="#669cff" stop-opacity="0"/><stop offset=".27" stop-color="#669cff"/><stop offset=".65" stop-color="#81c8ff"/><stop offset="1" stop-color="#48e1cc"/></linearGradient></defs>
+<rect width="1100" height="246" rx="16" fill="#101e34"/><rect x="442" width="658" height="246" fill="url(#dots)"/>
+<g fill="none" stroke="url(#flow)" stroke-width="1.55">
+<path opacity="0.9" d="M398 192 C524 189 552 30 715 59 S907 287 1140 52"/>
+<path opacity="0.9" d="M398 193.1 C524 187.4 552 38.4 715 62.3 S907 277.7 1140 54.6"/>
+<path opacity="0.9" d="M398 194.3 C524 185.8 552 46.8 715 65.7 S907 268.5 1140 57.2"/>
+<path opacity="0.9" d="M398 195.4 C524 184.2 552 55.2 715 69 S907 259.2 1140 59.8"/>
+<path opacity="0.9" d="M398 196.5 C524 182.5 552 63.6 715 72.3 S907 250 1140 62.5"/>
+<path opacity="0.9" d="M398 197.6 C524 180.9 552 72.1 715 75.7 S907 240.7 1140 65.1"/>
+<path opacity="0.9" d="M398 198.8 C524 179.3 552 80.5 715 79 S907 231.5 1140 67.7"/>
+<path opacity="0.9" d="M398 199.9 C524 177.7 552 88.9 715 82.3 S907 222.2 1140 70.3"/>
+<path opacity="0.9" d="M398 201 C524 176.1 552 97.3 715 85.7 S907 212.9 1140 72.9"/>
+<path opacity="0.9" d="M398 202.2 C524 174.5 552 105.7 715 89 S907 203.7 1140 75.5"/>
+<path opacity="0.9" d="M398 203.3 C524 172.8 552 114.1 715 92.3 S907 194.4 1140 78.2"/>
+<path opacity="0.9" d="M398 204.4 C524 171.2 552 122.5 715 95.7 S907 185.2 1140 80.8"/>
+<path opacity="0.9" d="M398 205.5 C524 169.6 552 130.9 715 99 S907 175.9 1140 83.4"/>
+<path opacity="0.9" d="M398 206.7 C524 168 552 139.3 715 102.3 S907 166.7 1140 86"/>
+<path opacity="0.8" d="M398 207.8 C524 166.4 552 147.7 715 105.7 S907 157.4 1140 88.6"/>
+<path opacity="0.8" d="M398 208.9 C524 164.8 552 156.2 715 109 S907 148.2 1140 91.2"/>
+<path opacity="0.8" d="M398 210.1 C524 163.2 552 164.6 715 112.3 S907 138.9 1140 93.8"/>
+<path opacity="0.8" d="M398 211.2 C524 161.5 552 173 715 115.7 S907 129.6 1140 96.5"/>
+<path opacity="0.8" d="M398 212.3 C524 159.9 552 181.4 715 119 S907 120.4 1140 99.1"/>
+<path opacity="0.8" d="M398 213.4 C524 158.3 552 189.8 715 122.3 S907 111.1 1140 101.7"/>
+<path opacity="0.8" d="M398 214.6 C524 156.7 552 198.2 715 125.7 S907 101.9 1140 104.3"/>
+<path opacity="0.7" d="M398 215.7 C524 155.1 552 206.6 715 129 S907 92.6 1140 106.9"/>
+<path opacity="0.7" d="M398 216.8 C524 153.5 552 215 715 132.3 S907 83.4 1140 109.5"/>
+<path opacity="0.7" d="M398 217.9 C524 151.8 552 223.4 715 135.7 S907 74.1 1140 112.2"/>
+<path opacity="0.7" d="M398 219.1 C524 150.2 552 231.8 715 139 S907 64.8 1140 114.8"/>
+<path opacity="0.7" d="M398 220.2 C524 148.6 552 240.3 715 142.3 S907 55.6 1140 117.4"/>
+<path opacity="0.7" d="M398 221.3 C524 147 552 248.7 715 145.7 S907 46.3 1140 120"/>
+<path opacity="0.6" d="M398 222.5 C524 145.4 552 257.1 715 149 S907 37.1 1140 122.6"/>
+<path opacity="0.6" d="M398 223.6 C524 143.8 552 265.5 715 152.3 S907 27.8 1140 125.2"/>
+<path opacity="0.6" d="M398 224.7 C524 142.2 552 273.9 715 155.7 S907 18.6 1140 127.8"/>
+<path opacity="0.6" d="M398 225.8 C524 140.5 552 282.3 715 159 S907 9.3 1140 130.5"/>
+<path opacity="0.6" d="M398 227 C524 138.9 552 290.7 715 162.3 S907 0.1 1140 133.1"/>
+<path opacity="0.6" d="M398 228.1 C524 137.3 552 299.1 715 165.7 S907 -9.2 1140 135.7"/>
+<path opacity="0.5" d="M398 229.2 C524 135.7 552 307.5 715 169 S907 -18.5 1140 138.3"/>
+<path opacity="0.5" d="M398 230.4 C524 134.1 552 315.9 715 172.3 S907 -27.7 1140 140.9"/>
+<path opacity="0.5" d="M398 231.5 C524 132.5 552 324.4 715 175.7 S907 -37 1140 143.5"/>
+<path opacity="0.5" d="M398 232.6 C524 130.8 552 332.8 715 179 S907 -46.2 1140 146.2"/>
+<path opacity="0.5" d="M398 233.7 C524 129.2 552 341.2 715 182.3 S907 -55.5 1140 148.8"/>
+<path opacity="0.4" d="M398 234.9 C524 127.6 552 349.6 715 185.7 S907 -64.7 1140 151.4"/>
+<path opacity="0.4" d="M398 236 C524 126 552 358 715 189 S907 -74 1140 154"/>
+</g>
+<path d="M433 202H510C579 202 574 92 643 92H743C819 92 840 179 916 179H1014C1053 179 1072 198 1112 198" stroke="#669cff" fill="none" stroke-width="3.5"/>
+<circle cx="510" cy="202" r="7.5" fill="#101e34" stroke="#669cff" stroke-width="3.6"/>
+<circle cx="643" cy="92" r="7.5" fill="#101e34" stroke="#669cff" stroke-width="3.6"/>
+<circle cx="743" cy="92" r="7.5" fill="#101e34" stroke="#669cff" stroke-width="3.6"/>
+<circle cx="916" cy="179" r="7.5" fill="#101e34" stroke="#669cff" stroke-width="3.6"/>
+<circle cx="1014" cy="179" r="7.5" fill="#101e34" stroke="#669cff" stroke-width="3.6"/>
+<path d="M537 43H623C684 43 710 152 776 152H825C881 152 891 62 948 62H1108" stroke="#48e1cc" fill="none" stroke-width="3.5"/>
+<circle cx="623" cy="43" r="7.5" fill="#101e34" stroke="#48e1cc" stroke-width="3.6"/>
+<circle cx="776" cy="152" r="7.5" fill="#101e34" stroke="#48e1cc" stroke-width="3.6"/>
+<circle cx="825" cy="152" r="7.5" fill="#101e34" stroke="#48e1cc" stroke-width="3.6"/>
+<circle cx="948" cy="62" r="7.5" fill="#101e34" stroke="#48e1cc" stroke-width="3.6"/>
+<circle cx="1058" cy="62" r="7.5" fill="#101e34" stroke="#48e1cc" stroke-width="3.6"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif"><text x="51" y="127" fill="#f2f8ff" font-weight="700" font-size="85" letter-spacing="-3">Gaole Dai</text><text x="56" y="179" fill="#9acaff" font-size="32" font-weight="500" letter-spacing="0.6">AI Agent Engineering</text></g>
+</svg>
