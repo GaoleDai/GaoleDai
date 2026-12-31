@@ -3,38 +3,46 @@
   <img src="./assets/banner-light.svg" alt="Gaole Dai · AI Agent Engineering" width="100%">
 </picture>
 
-我用 Python 构建 AI 应用，主要做多智能体协作、知识检索和跨会话记忆。
+我用 Python 开发智能客服和数据分析应用。这里也记录了我对检索质量和跨会话记忆的实验。
 
 ## 代表项目
 
-### [<img src="./assets/smartcs.svg" width="25" height="25" align="absmiddle" alt=""> SmartCS](https://github.com/GaoleDai/agent-service-workbench) · 电商售后
+### [<img src="./assets/smartcs.svg" width="24" height="24" align="absmiddle" alt=""> SmartCS](https://github.com/GaoleDai/agent-service-workbench) · 电商售后多智能体客服系统
 
-用户说“帮我退款”时，模型先生成办理草稿。服务端核验订单归属、等待确认和必要的审批，执行后再凭回执更新状态。重复提交时，系统返回原有回执。
+四个 Agent 通过 LangGraph 协作，处理政策咨询、订单查询和退款申请。政策答复附有原文出处，工单写入前由服务端校验权限并按需送审。在一次退款工单测试中，**24 次并发重试均复用原回执**，没有重复建单。
 
-`LangGraph` `FastAPI` `PostgreSQL` `pgvector`　[在线演示](http://101.132.94.33:18000/) · [查看编排](https://github.com/GaoleDai/agent-service-workbench#核心设计)
+[在线体验](http://101.132.94.33:18000/) · [多智能体编排](https://github.com/GaoleDai/agent-service-workbench#核心设计) · [并发与恢复测试](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/implementation-history/17-transactional-execution.md)
 
-### [<img src="./assets/metriclens.svg" width="25" height="25" align="absmiddle" alt=""> MetricLens](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics) · 数据分析
+### [<img src="./assets/metriclens.svg" width="24" height="24" align="absmiddle" alt=""> MetricLens](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics) · 多源数据分析与报告工作台
 
-一笔订单有多件商品、分多次支付，怎样避免销售额被重复计算？工作台按各自粒度汇总商品和支付记录，保留查询快照。用户可以从网页、飞书或 MCP 发起分析，按版本核对报告。
+用户通过网页、飞书或 MCP 提问，系统从授权文件和 PostgreSQL 表中选择数据源。Deep Agents 协调数据分析和报告生成，**报告指标可追溯到源文件或 SQL 快照**。修改 HTML 或 Excel 报告时，原版和修订版分别保存。
 
-`Deep Agents` `SQL` `MCP` `React`　[查看工作流](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作)
+[工作流设计](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics#agent-如何协作) · [指标校验实现](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/blob/main/src/workflows/verification.py) · [版本回归测试](https://github.com/GaoleDai/MetricLens-MultiAgent-Analytics/blob/main/tests/test_report_versions.py)
 
-### [<img src="./assets/memory.svg" width="25" height="25" align="absmiddle" alt=""> Agent Memory Lab](https://github.com/GaoleDai/four-layer-agent-memory-lab) · 跨会话记忆
+### [<img src="./assets/memory.svg" width="24" height="24" align="absmiddle" alt=""> Agent Memory Lab](https://github.com/GaoleDai/four-layer-agent-memory-lab) · 跨会话记忆对照实验
 
-先告诉助手“不吃辣，午餐预算 30 元”，再开一个会话，只问“明天中午吃什么？”实验台并排展示四层记忆和 Deep Agents 读回的偏好、实际 SQL 条件及 Token 用量。
+在相同的选餐任务下，对比四层记忆、Deep Agents 文件记忆和关闭长期记忆时的表现。实验台并排展示读回的偏好与 SQL 筛选条件，方便核查**哪些偏好真正影响了推荐**，并比较耗时和 Token 用量。
 
-`Agent Memory` `SQLite`　[复现选餐实验](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/MEAL_LAB.md)
+[记忆架构](https://github.com/GaoleDai/four-layer-agent-memory-lab#四层记忆与跨会话编排) · [复现实验](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/MEAL_LAB.md) · [验证记录](https://github.com/GaoleDai/four-layer-agent-memory-lab/blob/main/docs/VALIDATION.md)
 
-## 检索实验 · 为什么调小切片上限没有效果？
+## 实验笔记 · 售后政策检索
 
-SmartCS 检索售后政策时，有时找到了条款，却漏掉了下一行的例外。把切片上限从 1,000 字符调到 650，切片数仍是 1,115。原文在解析时就已被拆成了短段落。
+SmartCS 能找到退货条款，有时却漏掉下一行的例外。把切片上限从 1,000 字符降到 650 后，切片数仍是 1,115。检查原文发现，解析器早已把条款拆成短段落，中位长度只有 31 个字符。
 
-接着把同一条款下的相邻段落合并，再检查重排后的前五条结果能否找齐证据。
+**把同一条款的相邻段落合并后，第二轮 12 道新题都能在重排后的前五条结果中找齐证据。** 代价是平均正文长度从 378 字符增加到 754 字符。
 
-| 重排后的前五条结果 | 按原段落切分 | 合并同条款 |
+<details>
+<summary>查看两轮对照数据与实验口径</summary>
+
+| 指标 | 按原段落切分 | 合并同条款 |
 | :--- | ---: | ---: |
-| 首轮对照 · 证据齐全的题数 | 12 / 16 | 16 / 16 |
-| 第二轮新题 · 证据齐全的题数 | 11 / 12 | 12 / 12 |
-| 第二轮平均正文长度 | 378 字符 | 754 字符 |
+| 索引切片数 | 1,115 | 522 |
+| 首轮对照题 · Top 5 证据齐全 | 12 / 16 | 16 / 16 |
+| 第二轮新题 · Top 5 证据齐全 | 11 / 12 | 12 / 12 |
+| 第二轮 Top 5 平均正文长度 | 378 字符 | 754 字符 |
 
-代价是第二轮送入上下文的正文接近翻倍。这里统计的是证据覆盖，回答是否正确还需要单独核验。[实验设计与失分案例](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/rag-chunking-evaluation.md)
+实验使用 8 份公开资料。第二轮沿用首轮选定的参数，换用未重复的来源与条款组合。表中统计的是检索结果能否覆盖所需证据，回答是否正确还要单独核验。
+
+[实验设计与失分案例](https://github.com/GaoleDai/agent-service-workbench/blob/main/docs/rag-chunking-evaluation.md)
+
+</details>
